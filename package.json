@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-jac",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "JAC issues marksheets & certificates via DigiLocker for 2009-2017.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-jac",
